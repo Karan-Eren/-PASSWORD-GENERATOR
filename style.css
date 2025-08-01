@@ -1,0 +1,119 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    text-align: center;
+    color: #bb86fc;
+    margin-top: 0;
+}
+
+.password-display-container {
+    background-color: #121212;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.25rem;
+    word-break: break-all;
+}
+
+#copy-button {
+    background: none;
+    border: none;
+    color: #e0e0e0;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #333;
+    margin: 1.5rem 0;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.setting-title {
+    font-weight: bold;
+    color: #bb86fc;
+    margin-bottom: 0.75rem;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+}
+
+.strength-selector {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.strength-selector label {
+    flex-grow: 1;
+    text-align: center;
+    padding: 0.75rem 0.5rem;
+    background-color: #333;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    user-select: none;
+}
+
+.strength-selector input[type="radio"] {
+    display: none;
+}
+
+.strength-selector input[type="radio"]:checked + label {
+    background-color: #bb86fc;
+    color: #121212;
+    font-weight: bold;
+}
+
+input[type="range"], input[type="checkbox"] {
+    accent-color: #bb86fc;
+}
+
+#generate-button {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #bb86fc;
+    color: #121212;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#generate-button:hover {
+    background-color: #a36ef4;
+}

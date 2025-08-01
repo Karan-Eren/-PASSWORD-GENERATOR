@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+
+        <div class="password-display-container">
+            <span id="password-display">P@$$w0rd</span>
+            <button id="copy-button">📋</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting-group">
+                <div class="setting-title">Quick Presets</div>
+                <div class="strength-selector">
+                    <label><input type="radio" name="strength" value="weak"> Weak</label>
+                    <label><input type="radio" name="strength" value="medium"> Medium</label>
+                    <label><input type="radio" name="strength" value="strong" checked> Strong</label>
+                    <label><input type="radio" name="strength" value="veryStrong"> Very Strong</label>
+                </div>
+            </div>
+            
+            <hr>
+
+            <div class="setting-group">
+                <div class="setting-title">Customize</div>
+                <div class="setting">
+                    <label for="length">Password Length</label>
+                    <span id="length-value">16</span>
+                    <input type="range" id="length" min="8" max="32" value="16">
+                </div>
+                <div class="setting">
+                    <label for="uppercase">Include Uppercase (A-Z)</label>
+                    <input type="checkbox" id="uppercase" checked>
+                </div>
+                <div class="setting">
+                    <label for="lowercase">Include Lowercase (a-z)</label>
+                    <input type="checkbox" id="lowercase" checked>
+                </div>
+                <div class="setting">
+                    <label for="numbers">Include Numbers (0-9)</label>
+                    <input type="checkbox" id="numbers" checked>
+                </div>
+                <div class="setting">
+                    <label for="symbols">Include Symbols (!@#)</label>
+                    <input type="checkbox" id="symbols" checked>
+                </div>
+            </div>
+        </div>
+
+        <button id="generate-button">Generate New Password</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
